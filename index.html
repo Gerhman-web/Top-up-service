@@ -1,0 +1,41 @@
+<!doctype html>
+<html lang="uz">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#080914">
+<title>NEXORA — Gaming Top-Up Marketplace</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800;900&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet">
+<link rel="icon" href="favicon.svg"><link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div class="ambient a1"></div><div class="ambient a2"></div>
+<header class="topbar">
+ <a class="brand" href="#"><span class="brand-mark">N</span><span>NEXORA<span class="brand-dot">.</span></span></a>
+ <nav><a class="active" href="#home">Bosh sahifa</a><a href="#games">O‘yinlar</a><a href="#how">Qanday ishlaydi?</a><a href="#support">Yordam</a></nav>
+ <div class="actions"><button class="currency">UZS⌄</button><button class="login" id="loginBtn">Kirish</button><button class="menu" id="menuBtn">☰</button></div>
+</header>
+<main>
+<section class="hero" id="home">
+ <div class="hero-copy"><div class="eyebrow"><span class="pulse"></span> NEXT-GEN GAMING MARKETPLACE</div>
+ <h1>YOUR GAME.<br><span>YOUR POWER.</span></h1>
+ <p>Sevimli o‘yinlaringiz uchun top-up va raqamli mahsulotlar. Tez, qulay va xavfsiz.</p>
+ <div class="hero-actions"><a class="primary" href="#games">O‘yinlarni ko‘rish <b>↗</b></a><a class="secondary" href="#how">Qanday ishlaydi?</a></div>
+ <div class="hero-stats"><div><strong>120</strong><small>O‘yin katalogi</small></div><i></i><div><strong>24/7</strong><small>Online platforma</small></div><i></i><div><strong>Global</strong><small>Gaming market</small></div></div>
+ </div>
+ <div class="hero-art"><div class="orb orb-one"></div><div class="orb orb-two"></div><div class="hero-ring"></div><div class="hero-card card-back"><span>LEVEL UP</span><b>✦</b></div><div class="hero-card card-front"><div class="card-top"><span>NEXORA / 001</span><span class="live">● LIVE</span></div><div class="controller">⌁</div><div class="card-bottom"><strong>GAME ON.</strong><small>POWER YOUR PLAY</small></div></div><div class="floating-tag tag-a">⚡ INSTANT TOP-UP</div><div class="floating-tag tag-b">✦ PLAY WITHOUT LIMITS</div></div>
+</section>
+<section class="trust-strip"><span>BUILT FOR GAMERS</span><b>✦</b><span>GLOBAL CATALOG</span><b>✦</b><span>SECURE CHECKOUT</span><b>✦</b><span>ONE PLACE. EVERY GAME.</span></section>
+<section class="games-section" id="games">
+ <div class="section-head"><div><div class="eyebrow">DISCOVER YOUR NEXT TOP-UP</div><h2>Choose your <span>game.</span></h2><p>120 ta o‘yin katalogi. O‘zingizga kerakli o‘yinni toping.</p></div><div class="catalog-count"><strong id="gameCount">120</strong><span>GAMES IN CATALOG</span></div></div>
+ <div class="toolbar"><label class="search"><span>⌕</span><input id="searchInput" placeholder="O‘yin nomini qidiring..."></label><div class="filters" id="filters"><button class="filter active" data-cat="All">Barchasi</button><button class="filter" data-cat="MOBA">MOBA</button><button class="filter" data-cat="RPG">RPG</button><button class="filter" data-cat="FPS">FPS</button><button class="filter" data-cat="Battle Royale">Battle Royale</button><button class="filter" data-cat="Gift Card">Gift Cards</button></div></div>
+ <div class="game-grid" id="gameGrid"></div>
+ <div class="empty hidden" id="emptyState">Bu qidiruv bo‘yicha o‘yin topilmadi.</div>
+</section>
+<section class="how-section" id="how"><div class="eyebrow">SIMPLE. FAST. SECURE.</div><h2>Three steps. <span>Game on.</span></h2><div class="steps"><article><div class="step-no">01</div><div class="step-icon">⌕</div><h3>O‘yinni tanlang</h3><p>120 ta o‘yin katalogidan kerakli o‘yinni toping.</p></article><article><div class="step-no">02</div><div class="step-icon">◈</div><h3>Paketni tanlang</h3><p>Provayderdan mavjud mahsulot va narxlar olinadi.</p></article><article><div class="step-no">03</div><div class="step-icon">↗</div><h3>Top-up qiling</h3><p>To‘lov va buyurtma provayder tasdig‘idan keyin bajariladi.</p></article></div></section>
+<section class="notice"><div class="notice-icon">ⓘ</div><div><strong>Haqiqiy narxlar va avtomatik top-up</strong><p>Hozirgi paket narxlari va buyurtma funksiyasi provayder API kalitlari ulanmaguncha faollashtirilmaydi. Saytda soxta narx yoki soxta muvaffaqiyat ko‘rsatilmaydi.</p></div></section>
+</main>
+<footer id="support"><a class="brand" href="#"><span class="brand-mark">N</span><span>NEXORA<span class="brand-dot">.</span></span></a><span>© 2026 NEXORA. Gaming, upgraded.</span><a href="mailto:support@nexora.example">Support</a></footer>
+<div class="modal hidden" id="gameModal"><div class="modal-backdrop" id="closeBackdrop"></div><div class="modal-panel"><button class="close" id="closeModal">×</button><div class="modal-cover" id="modalCover"></div><div class="modal-content"><div class="eyebrow">GAME TOP-UP</div><h2 id="modalTitle">Game</h2><p id="modalCategory"></p><div class="package-heading">AVAILABLE PACKAGES <span>LIVE CATALOG</span></div><div class="provider-message"><b>Provider API ulanmagan</b><p>Bu o‘yin uchun haqiqiy paketlar va narxlarni ko‘rsatish uchun top-up provayderini ulash kerak. API ulanmaguncha narxlar to‘qib chiqarilmaydi.</p></div><button class="primary wide" disabled>Top-up hozircha mavjud emas</button></div></div></div>
+<script src="app.js"></script>
+</body></html>
